@@ -1,0 +1,10 @@
+// Configuração para gerar o código JavaScript
+generator client {
+  provider = "prisma-client-js"
+}
+
+// Configuração da conexão com o banco MySQL
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
